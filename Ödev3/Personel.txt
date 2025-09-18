@@ -1,0 +1,8 @@
+Personel Özellikleri
+Adı (String)
+Soyadı (String)
+Yaşı (Integer)
+Pozisyonu (String)
+Yılı  (Integer)
+Departmanı (String)
+Çalışılan saat  (Integer)
